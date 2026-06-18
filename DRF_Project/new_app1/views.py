@@ -1,5 +1,4 @@
 
-from django.shortcuts import render
 from .models import NewModel
 from .serializer import NewModelSerializer
 from rest_framework import viewsets
