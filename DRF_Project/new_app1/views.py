@@ -1,3 +1,4 @@
+
 from django.shortcuts import render
 from .models import NewModel
 from .serializer import NewModelSerializer
