@@ -1,0 +1,20 @@
+[
+    {
+        "model": "new_app1.newmodel",
+        "pk":2,
+        "fields":{
+            "name":"kavya",
+            "gender":"female",
+            "role":"developer"
+        }
+    },
+    {
+        "model": "new_app1.newmodel",
+        "pk":3,
+        "fields":{
+            "name":"Devi",
+            "gender":"female",
+            "role":"manager"
+        }
+    }
+]
